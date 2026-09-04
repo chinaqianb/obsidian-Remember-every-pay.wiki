@@ -3,14 +3,21 @@
 
 # 中文
 
-<div style="
-  padding: 1rem 1rem;
-  margin-bottom: 1rem;
-  border: 1px solid #b6d4fe;
-  border-radius: 0.375rem;
-  color: #084298;
-  background-color: #cfe2ff;
-">
-  A simple primary alert—check it out!
-</div>
+> **警告**
+> 目前此教程适用于
+
+>![Static Badge](https://img.shields.io/badge/version-v1.2.1-red) 以下的版本
+
 在设置->第三方插件->Remember Every Pay界面中
+
+首先设置文件存储位置，他决定你记录的文件的存放位置
+
+找到**文件操作**->**创建文件的路径**
+
+默认为`${YYYY}/${YYYY-MM}.md`
+
+格式遵循以下的规则
+* 支持日期格式使用${}包裹
+* 后缀为.md
+* 支持文件路径，使用/分格，如2026/2026-09.md
+为2026文件夹下的2026-09.md文件
